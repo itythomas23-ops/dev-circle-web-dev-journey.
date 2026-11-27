@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hi, I'm Itohowo Thomas 
 
 I'm an aspiring software developer, data analyst, and AI enthusiast passionate about technology, innovation, and continuous learning.
@@ -27,3 +28,6 @@ My goal is not just to acquire technical skills but to imbibe the spirit of cons
 
 
 
+=======
+# dev-circle-web-dev-journey.
+>>>>>>> e8dd37687965636e13a172a619ec11f195093763
